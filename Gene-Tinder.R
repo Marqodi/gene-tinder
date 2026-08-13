@@ -1,8 +1,8 @@
 # ==============================================================================
-# FILE: Gene_Tinder.R
+# FILE: Gene-Tinder.R
 # AUTHOR: Marqus Odisho
 # ==============================================================================
-
+#' 
 # --- 1. LOAD LIBRARIES ---
 # Check for and install missing packages to ensure portability.
 # 'future' & 'future.apply': Essential for parallelizing the independent simulation runs.
@@ -438,7 +438,7 @@ Gene_Tinder <- function(
     
     # Configure Parallel Backend
     if (parallel) {
-      num_cores <- availableCores() - 2
+      num_cores <- availableCores() - 4
       if (num_cores < 1) num_cores <- 1
       plan(multisession, workers = num_cores)
       cat(paste("\n--- Mode: PARALLEL (Cores:", num_cores, ") ---\n"))
