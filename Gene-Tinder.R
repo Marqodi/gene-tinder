@@ -438,7 +438,7 @@ Gene_Tinder <- function(
     
     # Configure Parallel Backend
     if (parallel) {
-      num_cores <- availableCores() - 4
+      num_cores <- availableCores() - 1
       if (num_cores < 1) num_cores <- 1
       plan(multisession, workers = num_cores)
       cat(paste("\n--- Mode: PARALLEL (Cores:", num_cores, ") ---\n"))
