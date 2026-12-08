@@ -1,15 +1,14 @@
 # ==============================================================================
 # FILE: Gene-Tinder.R
 # AUTHOR: Marqus Odisho
+# Engine Version: 1.0.0
+# DESCRIPTION: Forward Genetic Simulation of Assortative Mating
 # ==============================================================================
 #' 
 # --- 1. LOAD LIBRARIES ---
 # Check for and install missing packages to ensure portability.
 # 'future' & 'future.apply': Essential for parallelizing the independent simulation runs.
 # 'dplyr' & 'readr': Standard tools for fast data manipulation and file I/O.
-required_packages <- c("future", "future.apply", "dplyr", "readr")
-new_packages <- required_packages[!(required_packages %in% installed.packages()[,"Package"])]
-if(length(new_packages)) install.packages(new_packages)
 
 library(future)       
 library(future.apply) 
