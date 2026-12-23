@@ -328,7 +328,7 @@ Gene_Tinder <- function(
         # Each mother picks ONE father based on her specific probability row.
         dad_picks <- sapply(1:n_moms, function(i) sample(nrow(dads), 1, prob=probs[i,]))
         
-        # --- E. REPRODUCTION (Mendelian Inheritance) ---
+        # --- E. REPRODUCTION (Mendelian Inheritance) --- 
         mom_reps <- rep(1:n_moms, times=spawns)
         actual_offspring <- length(mom_reps)
         
